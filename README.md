@@ -98,7 +98,7 @@ bcdedit /deletevalue {current} safeboot
 
 ```text
 C:\Windows\UniAccessLite.InstRoot
-C:\Windows\还有一个相关的忘了是啥了
+C:\Windows\UniAccessLite.CommEquipmentInfo
 C:\ProgramData\Leagsoft
 ```
 
